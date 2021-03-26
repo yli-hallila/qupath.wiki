@@ -17,17 +17,17 @@ _* supports only slides which are supported by OpenSlide, see supported formats 
 
 Annotations can include either a short text answer or a quiz. _QuPath Edu 2.0 aims to add support for proper quizzes and exams, utilizing whole slide images._
 
-_**click for a larger image**_
+<details>
+  <summary>Click here for demo of text answers</summary>
+  
+  <img src="https://i.imgur.com/2EY1Q9c.gif" alt="Text Answer">
+</details>
 
-<a href="https://i.imgur.com/2EY1Q9c.gif">
-    <img src="https://i.imgur.com/2EY1Q9c.gif" alt="Text Answer" width="49%">
-</a>
-
-<a href="https://i.imgur.com/lg6f5p1.gif">
-    <img src="https://i.imgur.com/lg6f5p1.gif" alt="Quiz Answer" width="49%">
-</a>
-
-_Image 1: **left**: text answer, **right**: quiz_
+<details>
+  <summary>Click here for demo of quiz answers</summary>
+  
+  <img src="https://i.imgur.com/lg6f5p1.gif" alt="Quiz Answer">
+</details>
 
 ### Slide tours
 
